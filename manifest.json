@@ -1,0 +1,14 @@
+{
+  "name": "Malica Restaurant",
+  "short_name": "Malica",
+  "description": "National & European Cuisine — Tashkent, Yunusabad District",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "assets/logo/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/logo/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
